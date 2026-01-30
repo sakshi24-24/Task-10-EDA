@@ -1,0 +1,21 @@
+EDA FINDINGS – TASK 10
+
+1. The dataset contains 4,600 records and 31 columns related to house pricing and property features.
+
+2. Initial inspection showed a well-structured dataset with numerical and categorical variables. After preprocessing, no missing values were present in the final dataset.
+
+3. Descriptive statistics revealed significant variation across numerical features such as price, living area, and lot size, indicating diverse property characteristics.
+
+4. Distribution analysis using histograms showed that several variables, including price and square footage, are right-skewed, which is typical in real estate data.
+
+5. Boxplot analysis identified the presence of outliers in multiple numerical columns, especially in price, bedrooms, and area-related features.
+
+6. Outliers were detected using the Interquartile Range (IQR) method, which is robust and effective for skewed data.
+
+7. Instead of removing outliers, capping was applied to limit extreme values. This approach helped reduce the influence of outliers while preserving the overall dataset size.
+
+8. Additional boolean outlier flag columns were created to track observations that originally contained extreme values.
+
+9. Correlation analysis showed a strong positive relationship between house price and living area features, suggesting that larger homes generally have higher prices.
+
+10. Overall, Exploratory Data Analysis helped improve data quality, uncover key patterns, and prepare a clean dataset suitable for further analysis or modeling.
